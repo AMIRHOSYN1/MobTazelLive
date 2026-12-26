@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>MobTazel | کلن MobTazel Live در ROB RUN</title>
+<meta name="claude:search" content="Dark gaming landing page for MobTazel Live, a ROB RUN clan. Visitors see a glowing red hero, a short intro and two cards linking to the clan's Telegram group and channel. Esports style, also called a clan website or gaming community page.">
+<meta name="description" content="MobTazel وب‌سایت رسمی کلن MobTazel Live در بازی ROB RUN. به گروه و کانال تلگرام ما بپیوندید.">
+<meta name="theme-color" content="#0b0b0d">
+<meta property="og:title" content="MobTazel | MobTazel Live">
+<meta property="og:description" content="کلن ROB RUN؛ به گروه و کانال تلگرام بپیوندید.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800;900&amp;family=Vazirmatn:wght@400;500;700&amp;display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0b0b0d;--bg2:#141417;--card:#16161a;--line:#2a2a30;
+  --red:#ff2a3d;--red2:#c4001a;--text:#f2f2f4;--muted:#9a9aa5;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+  color-scheme:dark;
+}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 72px)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--text);font-family:"Vazirmatn",system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;line-height:1.9;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+a{color:inherit;text-decoration:none}
+.brand{font-family:"Orbitron","Segoe UI",Arial,sans-serif;letter-spacing:.04em}
+.wrap{width:min(1080px,100% - 40px);margin-inline:auto}
+
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:rgba(11,11,13,.8);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:900;font-size:1.15rem}
+.mark{width:34px;height:34px;display:grid;place-items:center;border-radius:9px;background:linear-gradient(135deg,var(--red),var(--red2));box-shadow:0 0 18px rgba(255,42,61,.55);font-size:1rem;color:#fff;direction:ltr}
+nav{display:flex;gap:22px;font-size:.95rem;color:var(--muted)}
+nav a{transition:color .2s}
+nav a:hover{color:var(--red)}
+
+.hero{position:relative;min-height:calc(100vh - 64px);min-height:calc(100svh - 64px);display:grid;place-items:center;text-align:center;padding:64px 0;isolation:isolate;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;z-index:-2;background:
+  radial-gradient(600px 400px at 50% 38%,rgba(255,42,61,.22),transparent 70%),
+  linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px) 0 0/48px 48px,
+  linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px) 0 0/48px 48px;
+  -webkit-mask:radial-gradient(ellipse at center,#000 30%,transparent 80%);mask:radial-gradient(ellipse at center,#000 30%,transparent 80%)}
+.orb{position:absolute;z-index:-1;width:340px;height:340px;border-radius:50%;background:var(--red);filter:blur(130px);opacity:.16;animation:float 9s ease-in-out infinite}
+.orb.a{top:-80px;inset-inline-start:-80px}
+.orb.b{bottom:-120px;inset-inline-end:-80px;animation-delay:-4s}
+@keyframes float{50%{transform:translate(30px,24px) scale(1.12)}}
+.tag{display:inline-block;padding:6px 16px;border:1px solid rgba(255,42,61,.45);border-radius:99px;color:var(--red);font-size:.85rem;background:rgba(255,42,61,.07);margin-bottom:22px;direction:ltr}
+h1{font-size:clamp(3rem,13vw,7.5rem);line-height:1.05;font-weight:900;direction:ltr;
+  background:linear-gradient(180deg,#fff 30%,#ff5b6b 100%);-webkit-background-clip:text;background-clip:text;color:transparent;
+  filter:drop-shadow(0 0 28px rgba(255,42,61,.45));animation:glow 4s ease-in-out infinite}
+@keyframes glow{50%{filter:drop-shadow(0 0 42px rgba(255,42,61,.75))}}
+.sub{margin:22px auto 34px;max-width:560px;color:var(--muted);font-size:clamp(1rem,2.6vw,1.2rem)}
+.sub b{color:var(--text);font-weight:700}
+.cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:13px 28px;border-radius:12px;font-weight:700;font-family:inherit;font-size:1rem;border:1px solid transparent;cursor:pointer;transition:transform .25s,box-shadow .25s,background .25s,border-color .25s;direction:ltr}
+.btn.primary{background:linear-gradient(135deg,var(--red),var(--red2));color:#fff;box-shadow:0 8px 26px rgba(255,42,61,.35)}
+.btn.primary:hover{transform:translateY(-3px);box-shadow:0 12px 36px rgba(255,42,61,.6)}
+.btn.ghost{border-color:var(--line);background:rgba(255,255,255,.03)}
+.btn.ghost:hover{border-color:var(--red);transform:translateY(-3px);box-shadow:0 0 24px rgba(255,42,61,.25)}
+.btn:focus-visible,nav a:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+
+section{padding:90px 0}
+.eyebrow{color:var(--red);font-size:.85rem;font-weight:700;letter-spacing:.14em;direction:ltr;text-align:center}
+h2{text-align:center;font-size:clamp(1.7rem,5vw,2.5rem);margin:6px 0 18px}
+.lead{text-align:center;max-width:680px;margin:0 auto;color:var(--muted);font-size:1.05rem}
+.lead b{color:var(--text)}
+.line{width:64px;height:3px;margin:0 auto 22px;border-radius:3px;background:var(--red);box-shadow:0 0 14px var(--red)}
+
+#connect{background:linear-gradient(180deg,transparent,var(--bg2) 20%,var(--bg2) 80%,transparent)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;margin-top:46px}
+.card{position:relative;padding:34px 28px;border-radius:20px;background:var(--card);border:1px solid var(--line);text-align:center;transition:transform .3s,border-color .3s,box-shadow .3s;overflow:hidden}
+.card::before{content:"";position:absolute;inset:0;background:radial-gradient(320px 180px at 50% 0,rgba(255,42,61,.16),transparent 70%);opacity:0;transition:opacity .3s}
+.card:hover{transform:translateY(-8px);border-color:rgba(255,42,61,.6);box-shadow:0 18px 50px rgba(255,42,61,.18)}
+.card:hover::before{opacity:1}
+.card>*{position:relative}
+.ico{width:68px;height:68px;margin:0 auto 18px;display:grid;place-items:center;border-radius:18px;background:rgba(255,42,61,.1);border:1px solid rgba(255,42,61,.35);box-shadow:0 0 24px rgba(255,42,61,.25)}
+.ico svg{width:34px;height:34px;fill:var(--red)}
+.card h3{font-size:1.4rem;direction:ltr}
+.card p{color:var(--muted);margin:8px 0 24px;font-size:.98rem}
+
+footer{border-top:1px solid var(--line);padding:30px 0;text-align:center;color:var(--muted);font-size:.9rem}
+footer .brand{color:var(--text);font-weight:800}
+
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s ease}
+.reveal.in{opacity:1;transform:none}
+@media (max-width:620px){nav{display:none}section{padding:64px 0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="logo brand" href="#top" aria-label="MobTazel"><span class="mark">M</span>MOBTAZEL</a>
+    <nav aria-label="منوی اصلی">
+      <a href="#top">خانه</a>
+      <a href="#about">درباره کلن</a>
+      <a href="#connect">ارتباط با ما</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="orb a"></div><div class="orb b"></div>
+    <div class="wrap">
+      <span class="tag brand">ROB RUN CLAN</span>
+      <h1 class="brand">MobTazel</h1>
+      <p class="sub">کلن <b>MobTazel Live</b> در ROB RUN؛ جایی برای بازیکنانی که با هم بازی می‌کنند، با هم رشد می‌کنند و در تلگرام کنار هم هستند.</p>
+      <div class="cta">
+        <a class="btn primary" href="https://t.me/MobTazelLiveChat" target="_blank" rel="noopener noreferrer">Join Group</a>
+        <a class="btn ghost" href="https://t.me/MobTazelLiveChannel" target="_blank" rel="noopener noreferrer">Join Channel</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap reveal">
+      <div class="eyebrow brand">ABOUT</div>
+      <h2>درباره MobTazel Live</h2>
+      <div class="line"></div>
+      <p class="lead"><b>MobTazel Live</b> یک کلن گیمینگ در بازی <b>ROB RUN</b> است. هدف ما ساختن جمعی دوستانه و فعال از بازیکنان است؛ برای هماهنگی، تبادل تجربه و اطلاع از تازه‌ترین خبرها، همه‌چیز از طریق گروه و کانال تلگرام ما در دسترس است.</p>
+    </div>
+  </section>
+
+  <section id="connect">
+    <div class="wrap">
+      <div class="reveal">
+        <div class="eyebrow brand">CONNECT</div>
+        <h2>ارتباط با ما</h2>
+        <div class="line"></div>
+        <p class="lead">برای گفتگو با اعضا به گروه بپیوندید و برای دریافت اخبار، کانال را دنبال کنید.</p>
+      </div>
+      <div class="cards">
+        <article class="card reveal">
+          <div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.8 15.6l-.4 4.2c.6 0 .9-.3 1.2-.6l2.9-2.7 6 4.4c1.1.6 1.9.3 2.2-1l3.9-18.3c.4-1.6-.6-2.2-1.6-1.8L1.3 8.6c-1.5.6-1.5 1.5-.3 1.9l5.9 1.8L20.6 4c.6-.4 1.2-.2.7.2z"/></svg></div>
+          <h3 class="brand">Telegram Group</h3>
+          <p>گفتگوی زنده با اعضای کلن و هماهنگی برای بازی.</p>
+          <a class="btn primary" href="https://t.me/MobTazelLiveChat" target="_blank" rel="noopener noreferrer">Join Group</a>
+        </article>
+        <article class="card reveal">
+          <div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10v4a1 1 0 001 1h2l5 4V5L6 9H4a1 1 0 00-1 1zm13.5 2A4.5 4.5 0 0014 8v8a4.5 4.5 0 002.5-4zM14 3.2v2.1a7 7 0 010 13.4v2.1a9 9 0 000-17.6z"/></svg></div>
+          <h3 class="brand">Telegram Channel</h3>
+          <p>اطلاعیه‌ها و اخبار رسمی MobTazel Live.</p>
+          <a class="btn primary" href="https://t.me/MobTazelLiveChannel" target="_blank" rel="noopener noreferrer">Join Channel</a>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">© <span id="y">2026</span> <span class="brand">MobTazel Live</span> · ROB RUN Clan</div>
+</footer>
+
+<script>
+document.getElementById("y").textContent=new Date().getFullYear();
+(function(){
+  var els=document.querySelectorAll(".reveal");
+  if(!("IntersectionObserver" in window)){els.forEach(function(e){e.classList.add("in")});return;}
+  var io=new IntersectionObserver(function(en){
+    en.forEach(function(x){if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target);}});
+  },{threshold:.15});
+  els.forEach(function(e,i){e.style.transitionDelay=(i%3)*90+"ms";io.observe(e);});
+})();
+</script>
+</body>
+</html>
